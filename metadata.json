@@ -1,0 +1,6 @@
+{
+  "name": "Stock Market Data Analyzer",
+  "description": "A comprehensive stock market analysis platform with historical data fetching, technical indicators, backtesting strategies, and AI-powered market insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["Data Analysis", "Financial Visualization", "Backtesting", "AI Insights"]
+}
